@@ -1,6 +1,6 @@
 {
   "name": "extension",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "description": "manifest.json description",
   "type": "module",
@@ -12,7 +12,7 @@
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
     "check-types": "tsc --noEmit -p tsconfig.json",
-    "test": "bun test test",
+    "test": "bun test --env-file=.env.example test",
     "compile": "tsc --noEmit",
     "postinstall": "wxt prepare"
   },

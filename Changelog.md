@@ -23,3 +23,6 @@
 - [BC] app(update): add mark pocock skills to repo
 - [BC] ci(extension): ship tester-ready extension builds from an extension-v* tag
 - [BC] docs(repo): document changelog and versioning, and check the changelog in CI
+
+### v0.1.4
+- [BC] app(fix): route extension RPC through the web app so sign-in authorizes it
